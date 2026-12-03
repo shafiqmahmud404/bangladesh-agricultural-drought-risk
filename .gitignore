@@ -28,3 +28,6 @@ __pycache__/
 # documents that are not ours to redistribute
 /outputs_v3/validation/*.pdf
 /outputs_notebook/nbrun_log.txt
+
+# stray copy of a script inside the figures folder
+/outputs_v3/figures/*.py
