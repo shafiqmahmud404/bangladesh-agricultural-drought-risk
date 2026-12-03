@@ -1,0 +1,9 @@
+indicator,entropy weight,PCA weight
+Cropland share,0.182,0.319
+Agricultural population density,0.093,0.284
+Rain-fed share of cropland,0.541,0.014
+Livestock density (TLU/km²),0.184,0.384
+Poverty rate,0.164,0.394
+Literacy rate (inverted),0.058,0.351
+Safe water access (inverted),0.701,0.168
+Female-headed households,0.076,0.087

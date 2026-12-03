@@ -1,0 +1,30 @@
+# Only code and results are published. Everything else (raw input data, the Python
+# package folder, report drafts and slides) stays local.
+/*
+!/.gitignore
+!/README.md
+!/code/
+!/outputs_v3/
+!/outputs_notebook/
+!/GIS_layers/
+!/Appendix_Code_and_Outputs.ipynb
+
+# scripts that write the thesis report (they contain the thesis text) and local helpers
+/code/06_update_doc.py
+/code/09_update_doc_validation.py
+/code/15_update_doc_risk.py
+/code/19_update_doc_final.py
+/code/20_make_slides_objective1.py
+/code/21_update_doc_v5.py
+/code/25_front_matter_appendix.py
+/code/27_update_doc_v7.py
+/code/v5_text.py
+/code/docx_tools.py
+/code/word_refresh.ps1
+/code/appendix_notebook_v4_backup.py
+__pycache__/
+*.pyc
+
+# documents that are not ours to redistribute
+/outputs_v3/validation/*.pdf
+/outputs_notebook/nbrun_log.txt

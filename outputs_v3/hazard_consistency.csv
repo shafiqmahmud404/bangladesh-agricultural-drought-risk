@@ -1,0 +1,4 @@
+season,thesis_vs_improved_rho,thesis_vs_improved_same,thesis_vs_improved_adj,p15_vs_p25_rho,p15_vs_p25_same,p15_vs_p25_VH_retained,split_half_rho
+pre,0.892,0.644,0.982,0.751,0.423,0.667,-0.174
+mon,0.941,0.654,0.984,0.721,0.444,0.492,-0.437
+post,0.923,0.674,0.988,0.653,0.339,0.203,-0.603

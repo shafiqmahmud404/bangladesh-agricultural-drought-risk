@@ -1,0 +1,4 @@
+season,corr_frequency,corr_severity,sd_obs_frequency,binomial_noise
+pre,0.5,0.35,0.1,0.12
+mon,0.06,0.44,0.07,0.11
+post,0.46,-0.14,0.09,0.12

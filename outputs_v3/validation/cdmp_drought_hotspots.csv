@@ -1,0 +1,207 @@
+district,upazila,severity_class,k1,comb,sevrank,k2,rabi
+Bagerhat,Morrelganj,Very severe,70.0,70,37,,
+Bagerhat,Bagerhat Sadar,Severe,94.0,94,66,,
+Bagerhat,Kachua,Severe,102.0,102,78,,
+Bagerhat,Rampal,Severe,112.0,112,93,,
+Bagerhat,Mollahat,Severe,,123,105,123.0,
+Barguna,Amtali,Moderate,,156,128,,156.0
+Barguna,Betagi,Slight,107.0,221,181,,114.0
+Bogra,Kahaloo,Very severe,,75,43,55.0,20.0
+Bogra,Adamdighi,Severe,42.0,123,104,47.0,34.0
+Bogra,Nandigram,Moderate,118.0,135,118,,17.0
+Bogra,Shajahanpur,Moderate,,162,133,44.0,118.0
+Bogra,Mhupchanchia,Moderate,96.0,166,139,49.0,21.0
+Bogra,Sariakandi,Moderate,,166,141,,166.0
+Bogra,Bogra Sadar,Moderate,,168,146,48.0,120.0
+Bogra,Sherpur,Moderate,,175,154,66.0,109.0
+Bogra,Mhunat,Moderate,,175,155,,175.0
+Bogra,Shibganj,Slight,104.0,229,186,42.0,83.0
+Chi,agong Chandanaish,Very severe,,67,35,,67.0
+Chi,agong Boalkhali,Very severe,,80,48,,80.0
+Chi,agong Pa ya,Severe,,84,54,,84.0
+Chi,agong Banshkhali,Severe,,86,57,,86.0
+Chi,agong Mirsharai,Severe,,99,72,,99.0
+Chi,agong Hathazari,Severe,,119,100,,119.0
+Chi,agong Rangunia,Moderate,,123,107,,123.0
+Chi,agong Fa kchhari,Moderate,,125,109,,125.0
+Chi,agong Satkania,Moderate,,126,111,,126.0
+Chi,agong Lohagara,Moderate,,129,114,,129.0
+Chi,agong Chandgaon,Moderate,,147,123,,147.0
+Chi,agong Chi agong Port,Moderate,,161,132,,161.0
+Chi,agong Bakalia,Moderate,,164,135,,164.0
+Chi,agong Sitakunda,Moderate,,165,136,99.0,66.0
+Chi,agong Raozan,Moderate,,167,144,,167.0
+Chi,agong Patenga,Slight,,211,174,71.0,140.0
+Chuadanga,Jiban Nagar,Severe,6.0,123,106,,117.0
+Chuadanga,Mamurhuda,Moderate,56.0,131,116,,75.0
+Chuadanga,Chuadanga,Moderate,69.0,174,152,,105.0
+Chuadanga,Alamdanga,Moderate,76.0,177,156,,101.0
+CoxGs,Bazar Ramu,Very severe,,56,22,,56.0
+CoxGs,Bazar Chakaria,Moderate,,128,112,,128.0
+CoxGs,Bazar Pekua,Moderate,,174,153,,174.0
+CoxGs,Bazar Teknaf,Moderate,,180,158,128.0,52.0
+CoxGs,Bazar Ukhia,Moderate,,182,159,118.0,64.0
+CoxGs,Bazar CoxGs Bazar,Slight,,191,163,115.0,76.0
+CoxGs,Bazar Maheshkhali,Slight,,194,165,101.0,93.0
+CoxGs,Bazar Kutubdia,Slight,,222,182,89.0,133.0
+Minajpur,Hakimpur,Very severe,,30,7,12.0,18.0
+Minajpur,Nawabganj,Very severe,,84,52,35.0,49.0
+Minajpur,Ghoraghat,Severe,,84,53,29.0,55.0
+Minajpur,Minajpur Sadar,Severe,49.0,123,103,27.0,47.0
+Minajpur,Parba pur,Moderate,,134,117,21.0,113.0
+Minajpur,Biral,Moderate,61.0,173,151,40.0,72.0
+Minajpur,Chirirbandar,Slight,86.0,207,172,24.0,97.0
+Minajpur,Khansama,Slight,,216,178,58.0,158.0
+Minajpur,Kaharole,Slight,99.0,242,194,45.0,98.0
+Minajpur,Bochaganj,Slight,89.0,283,201,63.0,131.0
+Minajpur,Birganj,Slight,111.0,299,205,46.0,142.0
+Faridpur,Faridpur Sadar,Severe,,104,84,104.0,
+Faridpur,Alfadanga,Moderate,87.0,147,122,60.0,
+Gaibandha,Sadullapur,Very severe,,68,36,68.0,
+Gaibandha,Palashbari,Severe,,120,101,120.0,
+Gaibandha,Gobindaganj,Moderate,,158,130,69.0,89.0
+Gopalganj,Gopalganj Sadar,Slight,108.0,184,161,76.0,
+Gopalganj,Kashiani,Slight,106.0,206,171,100.0,
+Jamalpur,Bakshiganj,Severe,,105,85,105.0,
+Jamalpur,Jamalpur Sadar,Severe,,116,98,116.0,
+Jamalpur,Sarishabari,Slight,,302,207,129.0,173.0
+Jessore,Sharsha,Very severe,15.0,80,47,,65.0
+Jessore,Abhaynagar,Severe,97.0,97,70,,
+Jessore,Chaugachha,Moderate,20.0,157,129,,137.0
+Jessore,Jhikargachha,Moderate,21.0,165,137,,144.0
+Jessore,Kotwali,Moderate,19.0,168,147,,149.0
+Jessore,Bagher Para,Slight,51.0,213,176,,162.0
+Jessore,Keshabpur,Slight,105.0,217,179,112.0,
+Jessore,Manirampur,Slight,55.0,224,183,,169.0
+Jhenaidah,Shailkupa,Very severe,77.0,77,45,,
+Jhenaidah,Maheshpur,Severe,10.0,101,75,,91.0
+Jhenaidah,Kotchandpur,Severe,17.0,112,94,,95.0
+Jhenaidah,Kaliganj,Moderate,46.0,168,148,,122.0
+Jhenaidah,Jhenaidah Sadar,Slight,44.0,194,166,,150.0
+Jhenaidah,Harinakunda,Slight,57.0,205,170,,148.0
+Joypurhat,Panchbibi,Very severe,,38,10,2.0,36.0
+Joypurhat,Khetlal,Very severe,23.0,57,25,20.0,14.0
+Joypurhat,Kalai,Very severe,52.0,62,29,7.0,3.0
+Joypurhat,Akkelpur,Severe,36.0,94,65,18.0,40.0
+Joypurhat,Joypurhat Sadar,Moderate,74.0,152,125,9.0,69.0
+Khulna,Macope,Severe,85.0,85,55,,
+Khulna,Terokhada,Severe,90.0,90,61,,
+Khulna,Mighalia,Severe,101.0,101,76,,
+Khulna,Ba aghata,Severe,113.0,113,96,,
+Khulna,Koyra,Slight,78.0,233,189,,155.0
+Khulna,Mumuria,Slight,92.0,263,199,,171.0
+Khulna,Paikgachha,Slight,38.0,319,210,130.0,151.0
+Kush,a Maulatpur,Moderate,30.0,167,143,80.0,57.0
+Kush,a Bheramara,Slight,39.0,233,188,84.0,110.0
+Kush,a Mirpur,Slight,54.0,249,195,122.0,73.0
+Kush,a Kush a Sadar,Slight,62.0,259,197,109.0,88.0
+Kush,a Kumarkhali,Slight,95.0,334,211,85.0,154.0
+Magura,Magura Sadar,Very severe,66.0,66,32,,
+Magura,Sreepur,Very severe,83.0,83,49,,
+Magura,Shalikha,Moderate,43.0,155,127,,112.0
+Magura,Mohammadpur,Slight,91.0,188,162,97.0,
+Manikganj,Harirampur,Severe,,111,92,111.0,
+Manikganj,Shibalaya,Moderate,,126,110,126.0,
+Maulvibazar,Kamalganj,Very severe,,70,38,,70.0
+Maulvibazar,Kulaura,Very severe,,79,46,,79.0
+Maulvibazar,Juri,Severe,,94,67,,94.0
+Maulvibazar,Sreemangal,Severe,,100,74,,100.0
+Maulvibazar,Barlekha,Severe,,103,81,,103.0
+Maulvibazar,Rajnagar,Moderate,,145,121,,145.0
+Maulvibazar,Maulvibazar,Moderate,,152,126,,152.0
+Meherpur,Meherpur Sadar,Very severe,47.0,71,39,,24.0
+Meherpur,Mujib Nagar,Very severe,53.0,72,41,,19.0
+Meherpur,Gangni,Severe,25.0,87,59,,62.0
+Mymensingh,Mhobaura,Moderate,,168,149,,168.0
+Mymensingh,Haluaghat,Moderate,,170,150,,170.0
+Naogaon,Niamatpur,Very severe,5.0,15,1,3.0,7.0
+Naogaon,Porsha,Very severe,3.0,23,4,16.0,4.0
+Naogaon,Sapahar,Very severe,4.0,26,5,17.0,5.0
+Naogaon,Patnitala,Very severe,18.0,31,8,1.0,12.0
+Naogaon,Mahadebpur,Very severe,31.0,45,13,6.0,8.0
+Naogaon,Raninagar,Very severe,12.0,54,21,41.0,1.0
+Naogaon,Manda,Very severe,28.0,63,30,33.0,2.0
+Naogaon,Mhamoirhat,Very severe,33.0,67,34,5.0,29.0
+Naogaon,Atrai,Severe,1.0,104,83,88.0,15.0
+Naogaon,Naogaon Sadar,Moderate,63.0,129,113,36.0,30.0
+Naogaon,Badalgachhi,Moderate,68.0,168,145,13.0,87.0
+Narail,Narail Sadar,Very severe,59.0,59,27,,
+Narail,Kalia,Moderate,58.0,148,124,90.0,
+Narail,Lohagara,Moderate,73.0,166,140,93.0,
+Natore,Baraigram,Very severe,40.0,83,51,,43.0
+Natore,Gurudaspur,Severe,45.0,90,62,,45.0
+Natore,Singra,Slight,71.0,213,175,119.0,23.0
+Natore,Lalpur,Slight,60.0,242,193,75.0,107.0
+Natore,Natore Sadar,Slight,64.0,255,196,110.0,81.0
+Natore,Baga para,Slight,82.0,290,204,92.0,116.0
+Nawabganj,Nachole,Very severe,7.0,20,3,4.0,9.0
+Nawabganj,Shibganj,Very severe,8.0,33,9,14.0,11.0
+Nawabganj,Gomastapur,Very severe,9.0,47,14,22.0,16.0
+Nawabganj,Chapai,Very severe,16.0,57,24,19.0,22.0
+Nawabganj,Bholahat,Very severe,26.0,64,31,28.0,10.0
+Netrakona,Kalmakanda,Severe,,87,58,87.0,
+Netrakona,Murgapur,Moderate,,165,138,,165.0
+Nilphamari,Kishoreganj,Very severe,,62,28,62.0,
+Nilphamari,Nilphamari Sadar,Very severe,,67,33,67.0,
+Nilphamari,Jaldhaka,Severe,,106,87,106.0,
+Pabna,Sujanagar,Very severe,,74,42,74.0,
+Pabna,Bera,Severe,,91,63,91.0,
+Pabna,Santhia,Severe,,102,77,102.0,
+Pabna,Faridpur,Severe,103.0,103,80,,
+Pabna,Chatmohar,Severe,37.0,108,90,,71.0
+Pabna,Atgharia,Slight,50.0,182,160,,132.0
+Pabna,Bhangura,Slight,84.0,225,184,,141.0
+Pabna,Ishwardi,Slight,48.0,241,192,72.0,121.0
+Pabna,Pabna Sadar,Slight,81.0,286,203,81.0,124.0
+Panchagarh,Tentulia,Very severe,,53,18,53.0,
+Panchagarh,Mebiganj,Very severe,,57,23,57.0,
+Panchagarh,Boda,Severe,,95,68,95.0,
+Panchagarh,Panchagarh,Severe,,103,79,103.0,
+Panchagarh,Atwari,Severe,,107,88,107.0,
+Patuakhali,Patuakhali,Moderate,,163,134,,163.0
+Patuakhali,Mirzaganj,Slight,116.0,231,187,,115.0
+Patuakhali,Kala Para,Slight,98.0,315,209,79.0,138.0
+Patuakhali,Galachipa,Slight,117.0,374,213,127.0,130.0
+Pirojpur,Rianagar,Severe,110.0,110,91,,
+Rajbari,Goalanda,Very severe,,50,16,50.0,
+Rajbari,Rajbari Sadar,Severe,,86,56,86.0,
+Rajbari,Pangsha,Slight,88.0,338,212,78.0,172.0
+Rajshahi,Tanore,Very severe,2.0,19,2,11.0,6.0
+Rajshahi,Godagari,Very severe,11.0,39,12,15.0,13.0
+Rajshahi,Shah Makhdum,Very severe,13.0,48,15,10.0,25.0
+Rajshahi,Murgapur,Very severe,29.0,54,20,25.0,
+Rajshahi,Paba,Severe,24.0,89,60,23.0,42.0
+Rajshahi,Mohanpur,Severe,14.0,104,82,64.0,26.0
+Rajshahi,Puthia,Severe,72.0,106,86,34.0,
+Rajshahi,Bagha,Moderate,35.0,159,131,32.0,92.0
+Rajshahi,Baghmara,Moderate,22.0,167,142,82.0,63.0
+Rajshahi,Charghat,Slight,27.0,195,167,8.0,160.0
+Rajshahi,Rajpara,Slight,79.0,241,191,56.0,106.0
+Rajshahi,Ma har,Slight,75.0,261,198,52.0,134.0
+Rajshahi,Boalia,Slight,93.0,302,206,73.0,136.0
+Rangpur,Badarganj,Very severe,,39,11,39.0,
+Rangpur,Mitha Pukur,Very severe,,51,17,51.0,
+Rangpur,Rangpur Sadar,Severe,,113,95,113.0,
+Rangpur,Taraganj,Moderate,,124,108,124.0,
+Rangpur,Pirganj,Moderate,,180,157,37.0,143.0
+Satkhira,Assasuni,Very severe,32.0,83,50,,51.0
+Satkhira,Mebhata,Severe,41.0,100,73,,59.0
+Satkhira,Kaliganj,Moderate,65.0,142,120,,77.0
+Satkhira,Shyamnagar,Slight,80.0,191,164,,111.0
+Satkhira,Tala,Slight,67.0,208,173,59.0,82.0
+Satkhira,Kalaroa,Slight,100.0,235,190,,135.0
+Satkhira,Satkhira Sadar,Slight,34.0,274,200,132.0,108.0
+Sherpur,Sreebardi,Very severe,,77,44,77.0,
+Sirajganj,Chauhali,Severe,,117,99,117.0,
+Sirajganj,Ullah Para,Moderate,,139,119,,139.0
+Sirajganj,Royganj,Slight,,197,169,70.0,127.0
+Sirajganj,Tarash,Slight,115.0,219,180,65.0,39.0
+Sirajganj,Kazipur,Slight,,229,185,83.0,146.0
+Tangail,Ghatail,Severe,,98,71,98.0,
+Tangail,Madhupur,Severe,,121,102,121.0,
+Tangail,Bhuapur,Moderate,,131,115,131.0,
+Thakurgaon,Baliadangi,Very severe,,30,6,30.0,
+Thakurgaon,Thakurgaon,Very severe,,54,19,54.0,
+Thakurgaon,Ranisankail,Slight,,197,168,38.0,159.0
+Thakurgaon,Haripur,Slight,,214,177,61.0,153.0
+Thakurgaon,Pirganj,Slight,114.0,314,208,43.0,157.0

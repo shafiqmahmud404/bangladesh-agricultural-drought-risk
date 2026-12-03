@@ -1,0 +1,13 @@
+season,component,AUC_cdmp,p,rho_inform_drought_risk,rho_inform_drought_exposure
+Pre-monsoon,Risk Index,0.491,0.619,0.176,0.218
+Pre-monsoon,Hazard,0.466,0.867,0.218,0.199
+Pre-monsoon,Exposure,0.583,0.003,0.236,0.314
+Pre-monsoon,Vulnerability,0.387,1.0,-0.108,-0.149
+Monsoon,Risk Index,0.509,0.379,0.07,0.124
+Monsoon,Hazard,0.372,1.0,-0.063,-0.04
+Monsoon,Exposure,0.659,0.0,0.236,0.314
+Monsoon,Vulnerability,0.455,0.934,-0.108,-0.149
+Post-monsoon,Risk Index,0.503,0.457,0.102,-0.093
+Post-monsoon,Hazard,0.45,0.962,-0.02,-0.2
+Post-monsoon,Exposure,0.56,0.017,0.236,-0.003
+Post-monsoon,Vulnerability,0.449,0.964,-0.108,0.019

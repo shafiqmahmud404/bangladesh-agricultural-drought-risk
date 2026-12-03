@@ -1,0 +1,10 @@
+season,asis,n,spearman_H,spearman_F,asis_mean
+pre,GS1 AL30,1040,0.307,0.303,12.36
+pre,GS1 AL50,1040,0.331,0.341,8.362
+mon,GS2 AL30,869,-0.087,0.046,3.147
+mon,GS2 AL50,869,-0.099,-0.025,1.153
+post,GS2 AL30,869,-0.151,-0.138,3.147
+post,GS2 AL50,869,-0.134,-0.095,1.153
+pre,GS1 AL30 vs CDMP Kharif-I (AUC),472,,,0.713
+mon,GS2 AL30 vs CDMP Kharif-II (AUC),472,,,0.583
+post,GS2 AL30 vs CDMP Rabi (AUC),472,,,0.588

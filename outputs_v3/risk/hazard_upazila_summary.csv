@@ -1,0 +1,4 @@
+season,Very Low,Low,Moderate,High,Very High,rho_mean_p90,top_districts_very_high
+Pre-monsoon,23,118,184,150,69,0.9596177635035326,Bogra; Sirajganj; Gaibandha; Tangail; Jamalpur
+Monsoon,18,76,119,159,172,0.9525217780079197,Bagerhat; Jessore; Jhenaidah; Rajshahi; Pabna
+Post-monsoon,48,76,128,184,108,0.9321345419628223,Bagerhat; Khulna; Jessore; Gazipur; Gopalganj

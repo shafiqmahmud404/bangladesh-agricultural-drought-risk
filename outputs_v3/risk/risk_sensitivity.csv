@@ -1,0 +1,46 @@
+season,variant,spearman,same,adjacent,vh_retained
+Pre-monsoon,Additive (arithmetic mean),0.99,29.96,98.53,100.0
+Pre-monsoon,Entropy weights,0.84,46.88,92.28,0.0
+Pre-monsoon,PCA weights,0.91,62.87,99.26,89.29
+Pre-monsoon,Lower bound 0.05,1.0,99.26,100.0,89.29
+Pre-monsoon,Lower bound 0.25,1.0,53.49,100.0,100.0
+Pre-monsoon,Hazard: zonal 90th percentile,1.0,89.52,100.0,25.0
+Pre-monsoon,Hazard: drought threshold -1.5,0.99,79.41,100.0,100.0
+Pre-monsoon,Without Cropland share,0.97,79.6,99.82,71.43
+Pre-monsoon,Without Agricultural population density,0.99,77.39,100.0,100.0
+Pre-monsoon,Without Rain-fed share of cropland,0.93,63.79,99.45,89.29
+Pre-monsoon,Without Livestock density (TLU/km²),0.99,77.02,100.0,100.0
+Pre-monsoon,Without Poverty rate,0.96,45.22,96.14,96.43
+Pre-monsoon,Without Literacy rate (inverted),0.96,70.96,99.82,85.71
+Pre-monsoon,Without Safe water access (inverted),0.99,93.38,99.82,82.14
+Pre-monsoon,Without Female-headed households,0.98,83.46,100.0,89.29
+Monsoon,Additive (arithmetic mean),0.98,43.01,98.71,100.0
+Monsoon,Entropy weights,0.84,31.07,80.15,13.95
+Monsoon,PCA weights,0.77,48.53,94.49,41.86
+Monsoon,Lower bound 0.05,1.0,98.16,100.0,100.0
+Monsoon,Lower bound 0.25,1.0,91.54,100.0,100.0
+Monsoon,Hazard: zonal 90th percentile,0.97,80.33,100.0,58.14
+Monsoon,Hazard: drought threshold -1.5,0.97,84.38,99.82,90.7
+Monsoon,Without Cropland share,0.94,74.63,99.45,65.12
+Monsoon,Without Agricultural population density,0.98,86.21,100.0,76.74
+Monsoon,Without Rain-fed share of cropland,0.83,49.45,97.79,74.42
+Monsoon,Without Livestock density (TLU/km²),0.98,84.38,100.0,88.37
+Monsoon,Without Poverty rate,0.93,74.26,99.63,65.12
+Monsoon,Without Literacy rate (inverted),0.92,65.62,99.63,46.51
+Monsoon,Without Safe water access (inverted),0.98,92.65,99.63,81.4
+Monsoon,Without Female-headed households,0.94,74.63,99.82,79.07
+Post-monsoon,Additive (arithmetic mean),0.99,41.36,99.26,100.0
+Post-monsoon,Entropy weights,0.86,31.25,83.82,10.53
+Post-monsoon,PCA weights,0.82,54.96,95.77,44.74
+Post-monsoon,Lower bound 0.05,1.0,96.14,100.0,97.37
+Post-monsoon,Lower bound 0.25,1.0,93.01,100.0,100.0
+Post-monsoon,Hazard: zonal 90th percentile,0.98,86.58,99.82,92.11
+Post-monsoon,Hazard: drought threshold -1.5,0.98,82.17,100.0,89.47
+Post-monsoon,Without Cropland share,0.96,79.6,99.82,84.21
+Post-monsoon,Without Agricultural population density,0.99,90.07,100.0,84.21
+Post-monsoon,Without Rain-fed share of cropland,0.88,57.54,98.9,44.74
+Post-monsoon,Without Livestock density (TLU/km²),0.98,89.15,100.0,81.58
+Post-monsoon,Without Poverty rate,0.95,62.13,99.08,94.74
+Post-monsoon,Without Literacy rate (inverted),0.94,73.16,99.82,71.05
+Post-monsoon,Without Safe water access (inverted),0.99,77.76,100.0,86.84
+Post-monsoon,Without Female-headed households,0.96,68.75,100.0,92.11

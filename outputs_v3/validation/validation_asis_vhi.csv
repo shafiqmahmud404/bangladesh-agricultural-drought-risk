@@ -1,0 +1,4 @@
+season,asis_season,n_points,r_national_model,p_model,r_national_observed_SMDI,p_observed,median_pointwise_rho,spearman_freq
+pre,GS1,335,0.148,0.599,0.342,0.213,0.051,-0.141
+mon,GS2,335,-0.737,0.002,-0.563,0.029,-0.339,-0.019
+post,GS2,335,-0.178,0.526,-0.088,0.755,-0.066,0.034

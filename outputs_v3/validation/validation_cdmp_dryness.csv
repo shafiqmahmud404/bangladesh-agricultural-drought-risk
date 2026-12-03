@@ -1,0 +1,7 @@
+season,indicator,AUC,p_value,mean_listed,mean_other
+pre,low seasonal rainfall (CHIRPS),0.975,0.0,257.169,504.249
+pre,low mean soil wetness (NASA POWER),0.516,0.303,0.475,0.47
+mon,low seasonal rainfall (CHIRPS),0.746,0.0,1371.316,1693.286
+mon,low mean soil wetness (NASA POWER),0.838,0.0,0.779,0.841
+post,low seasonal rainfall (CHIRPS),0.699,0.0,210.56,231.723
+post,low mean soil wetness (NASA POWER),0.483,0.722,0.645,0.646

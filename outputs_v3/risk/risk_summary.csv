@@ -1,0 +1,4 @@
+season,class 1,class 2,class 3,class 4,class 5,robust_high_or_vh,robust_vh,rho_H_E,rho_H_V,rho_E_V
+Pre-monsoon,117,166,150,83,28,14,11,0.234,0.204,0.267
+Monsoon,100,95,174,132,43,6,6,-0.326,-0.561,0.267
+Post-monsoon,96,152,175,83,38,7,7,-0.178,-0.436,0.267

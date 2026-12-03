@@ -1,0 +1,10 @@
+season,rule,spearman,same,adjacent,vh_retained,kappa_w
+pre,Product,0.991,85.996,99.925,82.735,0.946
+pre,Frequency only,0.768,44.001,87.627,86.878,0.684
+pre,Severity only,0.692,38.283,83.765,23.895,0.581
+mon,Product,0.929,45.032,93.551,58.705,0.739
+mon,Frequency only,0.479,32.471,73.36,50.126,0.392
+mon,Severity only,0.503,34.308,73.097,23.549,0.395
+post,Product,0.916,69.554,96.494,65.118,0.865
+post,Frequency only,0.743,37.214,80.409,98.199,0.58
+post,Severity only,0.171,22.122,57.837,1.517,0.137

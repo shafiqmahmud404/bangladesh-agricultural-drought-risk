@@ -1,0 +1,408 @@
+season,upazila,district,risk class,first priority,H pct,E pct,V pct,type
+Pre-monsoon,Aditmari,Lalmonirhat,High,False,76.83823529411765,95.22058823529412,59.375,Compound
+Pre-monsoon,Ajmiriganj,Habiganj,High,False,72.42647058823529,75.73529411764706,81.98529411764706,Compound
+Pre-monsoon,Atpara,Netrakona,High,False,70.40441176470588,80.14705882352942,85.84558823529412,Compound
+Pre-monsoon,Austagram,Kishoreganj,High,False,81.61764705882352,42.463235294117645,96.69117647058823,Compound
+Pre-monsoon,Badarganj,Rangpur,High,False,88.23529411764706,98.34558823529412,58.27205882352941,Compound
+Pre-monsoon,Bajitpur,Kishoreganj,High,False,63.23529411764706,47.97794117647059,89.52205882352942,Vulnerability-led
+Pre-monsoon,Bakshiganj,Jamalpur,Very High,True,93.38235294117648,94.48529411764706,94.11764705882352,Compound
+Pre-monsoon,Barhatta,Netrakona,High,True,78.30882352941177,83.45588235294117,83.27205882352942,Compound
+Pre-monsoon,Bera,Pabna,High,False,87.5,43.75,77.94117647058823,Compound
+Pre-monsoon,Bhurungamari,Kurigram,Very High,False,84.00735294117648,73.34558823529412,95.22058823529412,Compound
+Pre-monsoon,Biral,Dinajpur,High,False,61.21323529411765,93.19852941176471,82.90441176470588,Compound
+Pre-monsoon,Birampur,Dinajpur,High,False,96.32352941176471,62.31617647058824,65.80882352941177,Hazard-led
+Pre-monsoon,Bishwambarpur,Sunamganj,High,False,74.63235294117648,92.27941176470588,65.99264705882352,Exposure-led
+Pre-monsoon,Char Rajibpur,Kurigram,Very High,True,98.89705882352942,30.14705882352941,98.52941176470588,Compound
+Pre-monsoon,Chilmari,Kurigram,High,False,95.03676470588235,22.24264705882353,97.61029411764706,Compound
+Pre-monsoon,Chirirbandar,Dinajpur,High,False,83.08823529411765,93.56617647058823,76.10294117647058,Compound
+Pre-monsoon,Daulatpur,Manikganj,High,False,82.72058823529412,59.375,71.69117647058823,Hazard-led
+Pre-monsoon,Dewanganj,Jamalpur,Very High,True,95.22058823529412,78.49264705882352,96.50735294117648,Compound
+Pre-monsoon,Dhanbari,Tangail,Very High,False,99.08088235294117,95.77205882352942,53.125,Compound
+Pre-monsoon,Dhobaura,Mymensingh,High,False,65.625,90.44117647058823,90.80882352941177,Compound
+Pre-monsoon,Dhunat,Bogra,High,False,89.33823529411765,66.54411764705883,74.26470588235294,Hazard-led
+Pre-monsoon,Dhupchanchia,Bogra,High,False,91.36029411764706,89.70588235294117,40.80882352941176,Compound
+Pre-monsoon,Dinajpur Sadar,Dinajpur,High,False,77.75735294117648,85.66176470588235,54.04411764705882,Compound
+Pre-monsoon,Dowarabazar,Sunamganj,High,False,40.99264705882353,79.04411764705883,87.5,Compound
+Pre-monsoon,Durgapur,Netrakona,High,False,65.80882352941177,76.47058823529412,79.04411764705883,Compound
+Pre-monsoon,Fulbari,Dinajpur,High,False,94.30147058823529,66.72794117647058,67.83088235294117,Hazard-led
+Pre-monsoon,Gabtali,Bogra,High,False,94.66911764705883,73.52941176470588,52.57352941176471,Hazard-led
+Pre-monsoon,Gaffargaon,Mymensingh,High,False,86.58088235294117,71.875,54.22794117647059,Hazard-led
+Pre-monsoon,Gaibandha Sadar,Gaibandha,High,False,99.63235294117648,51.470588235294116,79.22794117647058,Compound
+Pre-monsoon,Gangachara,Rangpur,High,False,81.43382352941177,56.98529411764706,75.18382352941177,Compound
+Pre-monsoon,Gauripur,Mymensingh,High,False,70.22058823529412,90.07352941176471,66.54411764705883,Exposure-led
+Pre-monsoon,Ghoraghat,Dinajpur,Very High,False,98.71323529411765,60.29411764705882,84.92647058823529,Compound
+Pre-monsoon,Gobindaganj,Gaibandha,High,False,88.78676470588235,81.61764705882352,70.77205882352942,Compound
+Pre-monsoon,Gopalpur,Tangail,Very High,False,98.16176470588235,100.0,50.55147058823529,Compound
+Pre-monsoon,Gowainghat,Sylhet,High,False,43.93382352941176,80.33088235294117,95.40441176470588,Compound
+Pre-monsoon,Hakimpur,Dinajpur,High,False,96.69117647058823,73.16176470588235,69.66911764705883,Hazard-led
+Pre-monsoon,Haluaghat,Mymensingh,High,False,71.69117647058823,91.91176470588235,83.45588235294117,Compound
+Pre-monsoon,Hatiya,Noakhali,High,False,54.04411764705882,61.76470588235294,90.99264705882352,Vulnerability-led
+Pre-monsoon,Hizla,Barisal,High,False,55.14705882352941,87.31617647058823,82.16911764705883,Compound
+Pre-monsoon,Hossainpur,Kishoreganj,Very High,False,82.53676470588235,83.08823529411765,88.78676470588235,Compound
+Pre-monsoon,Ishwarganj,Mymensingh,High,False,72.61029411764706,96.69117647058823,63.970588235294116,Exposure-led
+Pre-monsoon,Islampur,Jamalpur,Very High,False,90.44117647058823,48.89705882352941,93.56617647058823,Compound
+Pre-monsoon,Itna,Kishoreganj,High,False,77.20588235294117,44.85294117647059,95.58823529411765,Compound
+Pre-monsoon,Jaldhaka,Nilphamari,High,False,45.220588235294116,98.71323529411765,74.44852941176471,Exposure-led
+Pre-monsoon,Jamalpur Sadar,Jamalpur,Very High,True,96.50735294117648,87.13235294117648,80.14705882352942,Compound
+Pre-monsoon,Jhenaigati,Sherpur,High,True,72.97794117647058,88.41911764705883,77.20588235294117,Compound
+Pre-monsoon,Kabirhat,Noakhali,High,False,59.375,86.76470588235294,91.17647058823529,Compound
+Pre-monsoon,Kalihati,Tangail,High,False,89.88970588235294,74.08088235294117,55.14705882352941,Hazard-led
+Pre-monsoon,Kalmakanda,Netrakona,Very High,True,68.56617647058823,88.78676470588235,92.46323529411765,Compound
+Pre-monsoon,Kamalnagar,Lakshmipur,High,False,66.72794117647058,70.40441176470588,91.91176470588235,Vulnerability-led
+Pre-monsoon,Kamarkhanda,Sirajganj,High,False,98.52941176470588,70.22058823529412,54.96323529411765,Hazard-led
+Pre-monsoon,Kanaighat,Sylhet,High,False,34.19117647058824,80.51470588235294,98.16176470588235,Compound
+Pre-monsoon,Karimganj,Kishoreganj,High,False,80.51470588235294,66.36029411764706,90.07352941176471,Compound
+Pre-monsoon,Katiadi,Kishoreganj,High,False,77.94117647058823,63.60294117647059,94.30147058823529,Compound
+Pre-monsoon,Kaunia,Rangpur,High,False,91.54411764705883,68.75,83.82352941176471,Compound
+Pre-monsoon,Kendua,Netrakona,High,False,72.79411764705883,86.58088235294117,89.33823529411765,Compound
+Pre-monsoon,Khansama,Dinajpur,High,False,56.06617647058824,95.58823529411765,81.80147058823529,Compound
+Pre-monsoon,Kishoreganj,Nilphamari,High,False,82.16911764705883,91.54411764705883,72.97794117647058,Compound
+Pre-monsoon,Kurigram Sadar,Kurigram,High,False,85.47794117647058,36.213235294117645,93.75,Compound
+Pre-monsoon,Lakhai,Habiganj,High,False,73.16176470588235,78.67647058823529,80.88235294117648,Compound
+Pre-monsoon,Lalmonirhat Sadar,Lalmonirhat,High,False,81.98529411764706,78.125,55.88235294117647,Compound
+Pre-monsoon,Madan,Netrakona,High,False,70.58823529411765,82.90441176470588,86.39705882352942,Compound
+Pre-monsoon,Madarganj,Jamalpur,Very High,True,96.875,97.05882352941177,95.95588235294117,Compound
+Pre-monsoon,Melandaha,Jamalpur,Very High,True,93.93382352941177,99.08088235294117,89.15441176470588,Compound
+Pre-monsoon,Mitha Pukur,Rangpur,High,False,99.26470588235294,65.99264705882352,65.25735294117648,Hazard-led
+Pre-monsoon,Mithamain,Kishoreganj,High,True,84.74264705882352,46.69117647058824,97.42647058823529,Compound
+Pre-monsoon,Mohanganj,Netrakona,High,False,70.77205882352942,84.375,84.74264705882352,Compound
+Pre-monsoon,Morrelganj,Bagerhat,High,False,51.28676470588235,67.83088235294117,90.625,Vulnerability-led
+Pre-monsoon,Muktagachha,Mymensingh,High,False,95.77205882352942,68.01470588235294,46.32352941176471,Hazard-led
+Pre-monsoon,Nagarpur,Tangail,High,False,73.52941176470588,82.72058823529412,82.72058823529412,Compound
+Pre-monsoon,Nageshwari,Kurigram,Very High,True,85.66176470588235,78.30882352941177,97.05882352941177,Compound
+Pre-monsoon,Nakla,Sherpur,Very High,False,83.63970588235294,97.24264705882352,75.73529411764706,Compound
+Pre-monsoon,Nalitabari,Sherpur,Very High,True,82.35294117647058,93.38235294117648,84.19117647058823,Compound
+Pre-monsoon,Nandail,Mymensingh,High,False,76.65441176470588,90.25735294117648,79.59558823529412,Compound
+Pre-monsoon,Nawabganj,Dinajpur,High,False,97.42647058823529,54.779411764705884,80.69852941176471,Compound
+Pre-monsoon,Netrokona Sadar,Netrakona,High,False,64.70588235294117,84.92647058823529,77.57352941176471,Compound
+Pre-monsoon,Nikli,Kishoreganj,High,False,78.67647058823529,55.51470588235294,93.93382352941177,Compound
+Pre-monsoon,Nilphamari Sadar,Nilphamari,High,False,59.55882352941176,95.40441176470588,57.720588235294116,Exposure-led
+Pre-monsoon,Pakundia,Kishoreganj,High,False,86.21323529411765,63.05147058823529,84.55882352941177,Compound
+Pre-monsoon,Palashbari,Gaibandha,High,False,94.11764705882352,66.91176470588235,71.50735294117648,Hazard-led
+Pre-monsoon,Parbatipur,Dinajpur,High,False,86.39705882352942,72.61029411764706,76.65441176470588,Compound
+Pre-monsoon,Phulbari,Kurigram,Very High,False,78.86029411764706,86.21323529411765,93.01470588235294,Compound
+Pre-monsoon,Phulpur,Mymensingh,High,False,84.55882352941177,92.46323529411765,70.95588235294117,Compound
+Pre-monsoon,Pirgachha,Rangpur,Very High,False,95.95588235294117,73.71323529411765,84.00735294117648,Compound
+Pre-monsoon,Pirganj,Rangpur,High,False,99.44852941176471,64.33823529411765,62.5,Hazard-led
+Pre-monsoon,Purbadhala,Netrakona,High,False,67.46323529411765,88.23529411764706,75.55147058823529,Compound
+Pre-monsoon,Rajarhat,Kurigram,Very High,False,90.99264705882352,72.79411764705883,91.36029411764706,Compound
+Pre-monsoon,Ramgati,Lakshmipur,High,False,67.64705882352942,57.16911764705882,97.24264705882352,Vulnerability-led
+Pre-monsoon,Raumari,Kurigram,Very High,True,89.70588235294117,92.09558823529412,98.34558823529412,Compound
+Pre-monsoon,Royganj,Sirajganj,Very High,False,91.91176470588235,94.30147058823529,66.17647058823529,Compound
+Pre-monsoon,Sadullapur,Gaibandha,Very High,False,99.81617647058823,75.0,78.30882352941177,Compound
+Pre-monsoon,Saghatta,Gaibandha,High,False,95.40441176470588,51.10294117647059,86.76470588235294,Compound
+Pre-monsoon,Sarail,Brahamanbaria,High,False,62.5,90.625,63.78676470588235,Exposure-led
+Pre-monsoon,Sarishabari,Jamalpur,Very High,False,97.24264705882352,82.53676470588235,76.28676470588235,Compound
+Pre-monsoon,Shahjadpur,Sirajganj,High,False,87.68382352941177,63.970588235294116,63.60294117647059,Hazard-led
+Pre-monsoon,Sherpur Sadar,Sherpur,Very High,True,90.625,98.89705882352942,87.13235294117648,Compound
+Pre-monsoon,Shibganj,Bogra,High,False,97.79411764705883,79.41176470588235,40.99264705882353,Compound
+Pre-monsoon,Singair,Manikganj,High,False,62.68382352941176,85.47794117647058,68.19852941176471,Exposure-led
+Pre-monsoon,Sonatola,Bogra,Very High,False,96.13970588235294,82.16911764705883,81.06617647058823,Compound
+Pre-monsoon,Sreebardi,Sherpur,Very High,False,87.86764705882352,95.95588235294117,76.83823529411765,Compound
+Pre-monsoon,Sreepur,Magura,High,False,63.78676470588235,91.36029411764706,58.45588235294118,Exposure-led
+Pre-monsoon,Subarnachar,Noakhali,High,False,59.00735294117647,67.09558823529412,95.03676470588235,Vulnerability-led
+Pre-monsoon,Sujanagar,Pabna,High,False,79.96323529411765,62.86764705882353,68.93382352941177,Hazard-led
+Pre-monsoon,Sulla,Sunamganj,High,False,52.20588235294118,62.68382352941176,88.41911764705883,Vulnerability-led
+Pre-monsoon,Sundarganj,Gaibandha,Very High,False,100.0,76.83823529411765,91.54411764705883,Compound
+Pre-monsoon,Taraganj,Rangpur,High,False,80.33088235294117,71.13970588235294,60.29411764705882,Hazard-led
+Pre-monsoon,Tarail,Kishoreganj,Very High,False,78.49264705882352,85.11029411764706,91.72794117647058,Compound
+Pre-monsoon,Tarash,Sirajganj,High,False,89.15441176470588,81.06617647058823,61.029411764705884,Compound
+Pre-monsoon,Trishal,Mymensingh,High,False,88.41911764705883,70.03676470588235,53.30882352941176,Hazard-led
+Pre-monsoon,Ulipur,Kurigram,High,False,92.09558823529412,31.61764705882353,95.77205882352942,Compound
+Pre-monsoon,Ullah Para,Sirajganj,High,False,90.25735294117648,88.60294117647058,50.91911764705882,Compound
+Monsoon,Ajmiriganj,Habiganj,High,False,18.198529411764707,75.73529411764706,81.98529411764706,Compound
+Monsoon,Amtali,Barguna,High,False,50.91911764705882,97.79411764705883,38.23529411764706,Exposure-led
+Monsoon,Ashuganj,Brahamanbaria,High,False,94.85294117647058,46.32352941176471,39.154411764705884,Hazard-led
+Monsoon,Atpara,Netrakona,High,False,17.463235294117645,80.14705882352942,85.84558823529412,Compound
+Monsoon,Austagram,Kishoreganj,Very High,False,51.83823529411765,42.463235294117645,96.69117647058823,Vulnerability-led
+Monsoon,Bagati Para,Natore,High,False,80.88235294117648,96.50735294117648,19.301470588235293,Compound
+Monsoon,Bajitpur,Kishoreganj,Very High,False,72.05882352941177,47.97794117647059,89.52205882352942,Vulnerability-led
+Monsoon,Bakshiganj,Jamalpur,High,False,8.823529411764707,94.48529411764706,94.11764705882352,Compound
+Monsoon,Balaganj,Sylhet,High,False,38.23529411764706,52.02205882352941,73.89705882352942,No dominant component
+Monsoon,Balia Kandi,Rajbari,High,False,68.19852941176471,78.86029411764706,29.22794117647059,Exposure-led
+Monsoon,Banchharampur,Brahamanbaria,Very High,False,67.27941176470588,65.07352941176471,73.71323529411765,No dominant component
+Monsoon,Baniachong,Habiganj,High,False,19.852941176470587,77.94117647058823,70.22058823529412,Exposure-led
+Monsoon,Barguna Sadar,Barguna,High,False,52.57352941176471,94.11764705882352,37.86764705882353,Exposure-led
+Monsoon,Barhatta,Netrakona,High,False,15.625,83.45588235294117,83.27205882352942,Compound
+Monsoon,Barura,Comilla,High,False,59.55882352941176,39.705882352941174,66.72794117647058,No dominant component
+Monsoon,Batiaghata,Khulna,High,False,87.5,95.03676470588235,22.977941176470587,Compound
+Monsoon,Bauphal,Patuakhali,High,False,39.338235294117645,79.96323529411765,51.83823529411765,Exposure-led
+Monsoon,Beani Bazar,Sylhet,High,False,55.33088235294118,70.58823529411765,45.220588235294116,No dominant component
+Monsoon,Bera,Pabna,High,False,70.03676470588235,43.75,77.94117647058823,Vulnerability-led
+Monsoon,Betagi,Barguna,High,False,57.35294117647059,86.94852941176471,48.89705882352941,Exposure-led
+Monsoon,Bhairab,Kishoreganj,High,False,83.27205882352942,41.911764705882355,72.42647058823529,Hazard-led
+Monsoon,Bhandaria,Pirojpur,High,False,71.69117647058823,70.77205882352942,44.11764705882353,No dominant component
+Monsoon,Bhanga,Faridpur,High,False,98.34558823529412,49.26470588235294,41.36029411764706,Hazard-led
+Monsoon,Bhedarganj,Shariatpur,Very High,False,64.15441176470588,93.93382352941177,67.46323529411765,Exposure-led
+Monsoon,Bijoynagar,Brahamanbaria,Very High,False,78.49264705882352,76.28676470588235,58.82352941176471,Compound
+Monsoon,Biral,Dinajpur,High,False,16.176470588235293,93.19852941176471,82.90441176470588,Compound
+Monsoon,Bishwambarpur,Sunamganj,High,False,41.36029411764706,92.27941176470588,65.99264705882352,Exposure-led
+Monsoon,Bishwanath,Sylhet,High,False,36.76470588235294,65.625,68.38235294117648,No dominant component
+Monsoon,Bochaganj,Dinajpur,High,False,21.691176470588236,94.85294117647058,74.63235294117648,Exposure-led
+Monsoon,Brahmanbaria Sadar,Brahamanbaria,High,False,74.81617647058823,71.50735294117648,25.0,No dominant component
+Monsoon,Char Bhadrasan,Faridpur,High,False,54.779411764705884,70.95588235294117,47.61029411764706,No dominant component
+Monsoon,Chhatak,Sunamganj,Very High,False,40.625,88.05147058823529,75.36764705882352,Compound
+Monsoon,Chunarughat,Habiganj,High,False,59.19117647058824,57.720588235294116,74.08088235294117,No dominant component
+Monsoon,Companiganj,Sylhet,High,False,30.330882352941174,77.57352941176471,80.33088235294117,Compound
+Monsoon,Dacope,Khulna,High,False,75.91911764705883,32.720588235294116,89.70588235294117,Compound
+Monsoon,Dakshin Sunamganj,Sunamganj,High,False,49.080882352941174,64.70588235294117,67.27941176470588,No dominant component
+Monsoon,Damudya,Shariatpur,High,False,63.60294117647059,58.45588235294118,57.16911764705882,No dominant component
+Monsoon,Dashmina,Patuakhali,Very High,True,46.13970588235294,89.52205882352942,79.96323529411765,Compound
+Monsoon,Daulatpur,Manikganj,High,False,47.24264705882353,59.375,71.69117647058823,No dominant component
+Monsoon,Delduar,Tangail,High,False,48.89705882352941,68.93382352941177,46.50735294117647,No dominant component
+Monsoon,Derai,Sunamganj,High,False,45.955882352941174,67.64705882352942,73.16176470588235,No dominant component
+Monsoon,Dewanganj,Jamalpur,High,False,12.132352941176471,78.49264705882352,96.50735294117648,Compound
+Monsoon,Dhanbari,Tangail,High,False,22.977941176470587,95.77205882352942,53.125,Exposure-led
+Monsoon,Dhobaura,Mymensingh,High,False,14.338235294117647,90.44117647058823,90.80882352941177,Compound
+Monsoon,Dhunat,Bogra,High,False,24.816176470588236,66.54411764705883,74.26470588235294,No dominant component
+Monsoon,Dighalia,Khulna,High,False,81.06617647058823,81.80147058823529,26.47058823529412,Compound
+Monsoon,Dowarabazar,Sunamganj,Very High,True,45.588235294117645,79.04411764705883,87.5,Compound
+Monsoon,Dumki,Patuakhali,High,False,61.029411764705884,84.55882352941177,40.25735294117647,Exposure-led
+Monsoon,Faridpur,Pabna,High,False,60.47794117647059,52.75735294117647,58.08823529411765,No dominant component
+Monsoon,Gaffargaon,Mymensingh,High,False,66.17647058823529,71.875,54.22794117647059,No dominant component
+Monsoon,Gaibandha Sadar,Gaibandha,High,False,31.61764705882353,51.470588235294116,79.22794117647058,Vulnerability-led
+Monsoon,Galachipa,Patuakhali,High,False,56.61764705882353,87.86764705882352,56.80147058823529,Exposure-led
+Monsoon,Gangni,Meherpur,Very High,False,73.34558823529412,53.49264705882353,76.47058823529412,Vulnerability-led
+Monsoon,Gauripur,Mymensingh,High,False,20.22058823529412,90.07352941176471,66.54411764705883,Exposure-led
+Monsoon,Ghior,Manikganj,High,False,59.375,96.875,32.720588235294116,Exposure-led
+Monsoon,Ghoraghat,Dinajpur,Very High,False,62.13235294117647,60.29411764705882,84.92647058823529,Vulnerability-led
+Monsoon,Goalandaghat,Rajbari,High,False,48.529411764705884,54.41176470588235,57.35294117647059,No dominant component
+Monsoon,Gobindaganj,Gaibandha,High,False,34.92647058823529,81.61764705882352,70.77205882352942,Exposure-led
+Monsoon,Godagari,Rajshahi,High,False,79.59558823529412,72.05882352941177,44.48529411764706,Hazard-led
+Monsoon,Gopalpur,Tangail,Very High,False,43.19852941176471,100.0,50.55147058823529,Exposure-led
+Monsoon,Gosairhat,Shariatpur,Very High,False,52.02205882352941,88.97058823529412,75.91911764705883,Compound
+Monsoon,Gowainghat,Sylhet,Very High,False,22.24264705882353,80.33088235294117,95.40441176470588,Compound
+Monsoon,Haim Char,Chandpur,High,False,39.52205882352941,52.94117647058824,79.77941176470588,Vulnerability-led
+Monsoon,Hajiganj,Chandpur,High,False,67.64705882352942,34.92647058823529,69.48529411764706,No dominant component
+Monsoon,Hakimpur,Dinajpur,High,False,50.36764705882353,73.16176470588235,69.66911764705883,No dominant component
+Monsoon,Haluaghat,Mymensingh,Very High,False,32.169117647058826,91.91176470588235,83.45588235294117,Compound
+Monsoon,Harinakunda,Jhenaidah,High,False,74.08088235294117,55.33088235294118,64.70588235294117,No dominant component
+Monsoon,Hatiya,Noakhali,High,False,21.139705882352942,61.76470588235294,90.99264705882352,Vulnerability-led
+Monsoon,Hizla,Barisal,Very High,True,57.53676470588235,87.31617647058823,82.16911764705883,Compound
+Monsoon,Homna,Comilla,High,False,58.27205882352941,63.23529411764706,77.75735294117648,Vulnerability-led
+Monsoon,Hossainpur,Kishoreganj,Very High,False,80.69852941176471,83.08823529411765,88.78676470588235,Compound
+Monsoon,Ishwarganj,Mymensingh,High,False,25.36764705882353,96.69117647058823,63.970588235294116,Exposure-led
+Monsoon,Itna,Kishoreganj,High,False,15.441176470588236,44.85294117647059,95.58823529411765,Vulnerability-led
+Monsoon,Jagannathpur,Sunamganj,High,False,36.029411764705884,74.26470588235294,74.81617647058823,No dominant component
+Monsoon,Jaintiapur,Sylhet,High,False,30.88235294117647,77.75735294117648,82.35294117647058,Compound
+Monsoon,Jhenaidah Sadar,Jhenaidah,High,False,97.05882352941177,52.38970588235294,45.77205882352941,Hazard-led
+Monsoon,Jhikargachha,Jessore,High,False,95.03676470588235,55.14705882352941,24.63235294117647,Hazard-led
+Monsoon,Juri,Maulvibazar,High,False,35.845588235294116,44.11764705882353,82.53676470588235,Vulnerability-led
+Monsoon,Kabirhat,Noakhali,High,False,14.522058823529413,86.76470588235294,91.17647058823529,Compound
+Monsoon,Kachua,Chandpur,High,False,47.42647058823529,57.904411764705884,71.875,No dominant component
+Monsoon,Kala Para,Patuakhali,High,False,29.963235294117645,98.16176470588235,37.5,Exposure-led
+Monsoon,Kalia,Narail,High,False,98.71323529411765,83.27205882352942,27.205882352941174,Compound
+Monsoon,Kalihati,Tangail,High,False,58.82352941176471,74.08088235294117,55.14705882352941,No dominant component
+Monsoon,Kalmakanda,Netrakona,High,False,6.61764705882353,88.78676470588235,92.46323529411765,Compound
+Monsoon,Kalukhali,Rajbari,High,False,76.47058823529412,93.01470588235294,35.11029411764706,Compound
+Monsoon,Kamalnagar,Lakshmipur,High,False,17.27941176470588,70.40441176470588,91.91176470588235,Vulnerability-led
+Monsoon,Kanaighat,Sylhet,Very High,True,45.77205882352941,80.51470588235294,98.16176470588235,Compound
+Monsoon,Kanthalia,Jhalokati,High,False,64.70588235294117,86.02941176470588,34.92647058823529,Exposure-led
+Monsoon,Karimganj,Kishoreganj,Very High,False,42.095588235294116,66.36029411764706,90.07352941176471,Vulnerability-led
+Monsoon,Kashiani,Gopalganj,High,False,75.18382352941177,55.88235294117647,47.42647058823529,Hazard-led
+Monsoon,Katiadi,Kishoreganj,Very High,False,87.86764705882352,63.60294117647059,94.30147058823529,Compound
+Monsoon,Kendua,Netrakona,Very High,False,25.183823529411764,86.58088235294117,89.33823529411765,Compound
+Monsoon,Kishoreganj Sadar,Kishoreganj,High,False,72.24264705882352,39.52205882352941,85.11029411764706,Vulnerability-led
+Monsoon,Kotali Para,Gopalganj,High,False,76.28676470588235,75.36764705882352,24.816176470588236,Compound
+Monsoon,Kuliar Char,Kishoreganj,Very High,False,98.52941176470588,44.48529411764706,92.27941176470588,Compound
+Monsoon,Kutubdia,Cox's Bazar,High,False,24.63235294117647,85.84558823529412,60.11029411764706,Exposure-led
+Monsoon,Lakhai,Habiganj,Very High,False,47.61029411764706,78.67647058823529,80.88235294117648,Compound
+Monsoon,Lakshmipur Sadar,Lakshmipur,High,False,25.919117647058826,45.220588235294116,85.66176470588235,Vulnerability-led
+Monsoon,Lalmohan,Bhola,High,False,35.294117647058826,82.35294117647058,49.81617647058824,Exposure-led
+Monsoon,Langadu,Rangamati,High,False,39.88970588235294,22.058823529411764,98.71323529411765,Vulnerability-led
+Monsoon,Madan,Netrakona,High,False,22.058823529411764,82.90441176470588,86.39705882352942,Compound
+Monsoon,Madarganj,Jamalpur,High,False,4.595588235294118,97.05882352941177,95.95588235294117,Compound
+Monsoon,Madhabpur,Habiganj,Very High,False,82.35294117647058,64.88970588235294,59.00735294117647,Hazard-led
+Monsoon,Magura Sadar,Magura,High,False,92.64705882352942,34.375,63.05147058823529,Hazard-led
+Monsoon,Maheshpur,Jhenaidah,High,False,94.30147058823529,47.42647058823529,41.911764705882355,Hazard-led
+Monsoon,Manikganj Sadar,Manikganj,High,False,66.54411764705883,71.32352941176471,41.17647058823529,No dominant component
+Monsoon,Manpura,Bhola,High,False,38.419117647058826,53.125,70.40441176470588,No dominant component
+Monsoon,Mathbaria,Pirojpur,Very High,False,70.58823529411765,65.44117647058823,84.375,Vulnerability-led
+Monsoon,Mehendiganj,Barisal,High,False,73.16176470588235,58.27205882352941,56.98529411764706,No dominant component
+Monsoon,Melandaha,Jamalpur,High,False,6.985294117647059,99.08088235294117,89.15441176470588,Compound
+Monsoon,Mirzaganj,Patuakhali,High,False,63.05147058823529,89.88970588235294,46.875,Exposure-led
+Monsoon,Mithamain,Kishoreganj,High,False,22.426470588235293,46.69117647058824,97.42647058823529,Vulnerability-led
+Monsoon,Mohammadpur,Magura,Very High,False,95.58823529411765,69.30147058823529,77.38970588235294,Compound
+Monsoon,Mohanganj,Netrakona,High,False,29.044117647058826,84.375,84.74264705882352,Compound
+Monsoon,Mollahat,Bagerhat,High,False,83.63970588235294,76.65441176470588,36.580882352941174,Compound
+Monsoon,Morrelganj,Bagerhat,Very High,False,81.61764705882352,67.83088235294117,90.625,Compound
+Monsoon,Muksudpur,Gopalganj,High,False,75.0,60.47794117647059,52.94117647058824,Hazard-led
+Monsoon,Muladi,Barisal,High,False,55.88235294117647,59.55882352941176,66.91176470588235,No dominant component
+Monsoon,Muradnagar,Comilla,High,False,38.786764705882355,49.44852941176471,78.86029411764706,Vulnerability-led
+Monsoon,Nabiganj,Habiganj,High,False,31.066176470588236,74.44852941176471,73.34558823529412,No dominant component
+Monsoon,Nabinagar,Brahamanbaria,High,False,70.77205882352942,69.66911764705883,64.15441176470588,No dominant component
+Monsoon,Nachole,Nawabganj,High,False,20.955882352941178,92.83088235294117,56.43382352941176,Exposure-led
+Monsoon,Nagarpur,Tangail,Very High,False,46.50735294117647,82.72058823529412,82.72058823529412,Compound
+Monsoon,Nakla,Sherpur,High,False,11.580882352941178,97.24264705882352,75.73529411764706,Compound
+Monsoon,Nalitabari,Sherpur,High,False,13.970588235294118,93.38235294117648,84.19117647058823,Compound
+Monsoon,Nandail,Mymensingh,Very High,False,44.85294117647059,90.25735294117648,79.59558823529412,Compound
+Monsoon,Nangalkot,Comilla,High,False,62.68382352941176,39.338235294117645,85.47794117647058,Vulnerability-led
+Monsoon,Nasirnagar,Brahamanbaria,Very High,False,73.52941176470588,89.33823529411765,67.64705882352942,Exposure-led
+Monsoon,Nawabganj,Dinajpur,High,False,38.60294117647059,54.779411764705884,80.69852941176471,Vulnerability-led
+Monsoon,Nawabganj Sadar,Nawabganj,High,False,61.94852941176471,45.955882352941174,86.94852941176471,Vulnerability-led
+Monsoon,Niamatpur,Naogaon,High,False,21.50735294117647,81.98529411764706,67.09558823529412,Exposure-led
+Monsoon,Nikli,Kishoreganj,Very High,False,60.11029411764706,55.51470588235294,93.93382352941177,Vulnerability-led
+Monsoon,Pakundia,Kishoreganj,Very High,False,88.78676470588235,63.05147058823529,84.55882352941177,Compound
+Monsoon,Palashbari,Gaibandha,High,False,51.10294117647059,66.91176470588235,71.50735294117648,No dominant component
+Monsoon,Pangsha,Rajbari,Very High,False,96.13970588235294,77.20588235294117,46.69117647058824,Compound
+Monsoon,Patharghata,Barguna,Very High,False,68.93382352941177,90.80882352941177,68.56617647058823,Exposure-led
+Monsoon,Patuakhali Sadar,Patuakhali,High,False,63.41911764705882,96.13970588235294,28.860294117647058,Exposure-led
+Monsoon,Phulpur,Mymensingh,High,False,17.647058823529413,92.46323529411765,70.95588235294117,Exposure-led
+Monsoon,Pirganj,Rangpur,High,False,37.86764705882353,64.33823529411765,62.5,No dominant component
+Monsoon,Rajoir,Madaripur,High,False,95.40441176470588,77.38970588235294,25.919117647058826,Compound
+Monsoon,Ramgati,Lakshmipur,High,False,12.5,57.16911764705882,97.24264705882352,Vulnerability-led
+Monsoon,Raumari,Kurigram,Very High,False,8.455882352941178,92.09558823529412,98.34558823529412,Compound
+Monsoon,Royganj,Sirajganj,High,False,37.5,94.30147058823529,66.17647058823529,Exposure-led
+Monsoon,Roypura,Narsingdi,High,False,85.66176470588235,32.904411764705884,68.01470588235294,Hazard-led
+Monsoon,Rupsa,Khulna,High,False,69.48529411764706,83.63970588235294,23.713235294117645,Exposure-led
+Monsoon,Sadarpur,Faridpur,High,False,76.83823529411765,54.04411764705882,34.55882352941176,Hazard-led
+Monsoon,Sadullapur,Gaibandha,High,False,33.82352941176471,75.0,78.30882352941177,Compound
+Monsoon,Saltha,Faridpur,High,False,61.58088235294118,72.24264705882352,33.82352941176471,No dominant component
+Monsoon,Santhia,Pabna,High,False,93.56617647058823,65.25735294117648,40.07352941176471,Hazard-led
+Monsoon,Sarail,Brahamanbaria,Very High,False,78.125,90.625,63.78676470588235,Compound
+Monsoon,Saturia,Manikganj,High,False,53.49264705882353,87.68382352941177,46.13970588235294,Exposure-led
+Monsoon,Serajdikhan,Munshiganj,High,False,92.46323529411765,76.10294117647058,25.183823529411764,Compound
+Monsoon,Shahjadpur,Sirajganj,High,False,49.81617647058824,63.970588235294116,63.60294117647059,No dominant component
+Monsoon,Shailkupa,Jhenaidah,Very High,False,75.55147058823529,91.72794117647058,47.05882352941176,Compound
+Monsoon,Shalikha,Magura,Very High,True,100.0,92.64705882352942,69.30147058823529,Compound
+Monsoon,Sharsha,Jessore,High,False,82.53676470588235,65.80882352941177,34.375,Hazard-led
+Monsoon,Sherpur Sadar,Sherpur,High,False,9.742647058823529,98.89705882352942,87.13235294117648,Compound
+Monsoon,Shib Char,Madaripur,High,False,86.58088235294117,68.19852941176471,32.536764705882355,Hazard-led
+Monsoon,Singair,Manikganj,Very High,False,83.08823529411765,85.47794117647058,68.19852941176471,Compound
+Monsoon,Sonagazi,Feni,High,False,51.28676470588235,48.345588235294116,70.58823529411765,No dominant component
+Monsoon,Sreebardi,Sherpur,High,False,9.375,95.95588235294117,76.83823529411765,Compound
+Monsoon,Sreepur,Magura,Very High,False,69.85294117647058,91.36029411764706,58.45588235294118,Exposure-led
+Monsoon,Subarnachar,Noakhali,High,False,15.257352941176471,67.09558823529412,95.03676470588235,Vulnerability-led
+Monsoon,Sujanagar,Pabna,Very High,False,93.38235294117648,62.86764705882353,68.93382352941177,Hazard-led
+Monsoon,Sulla,Sunamganj,High,False,20.036764705882355,62.68382352941176,88.41911764705883,Vulnerability-led
+Monsoon,Sunamganj Sadar,Sunamganj,High,False,54.41176470588235,84.74264705882352,52.75735294117647,Exposure-led
+Monsoon,Sundarganj,Gaibandha,High,False,17.830882352941178,76.83823529411765,91.54411764705883,Compound
+Monsoon,Tarail,Kishoreganj,Very High,False,32.536764705882355,85.11029411764706,91.72794117647058,Compound
+Monsoon,Tarash,Sirajganj,High,False,28.49264705882353,81.06617647058823,61.029411764705884,Exposure-led
+Monsoon,Terokhada,Khulna,Very High,True,95.22058823529412,97.97794117647058,52.20588235294118,Compound
+Monsoon,Titas,Comilla,High,False,31.985294117647058,50.91911764705882,81.61764705882352,Vulnerability-led
+Monsoon,Tungi Para,Gopalganj,High,False,65.625,80.88235294117648,37.68382352941176,Exposure-led
+Monsoon,Zakiganj,Sylhet,Very High,False,42.279411764705884,79.77941176470588,88.23529411764706,Compound
+Monsoon,Zanjira,Shariatpur,High,False,72.97794117647058,59.74264705882353,49.63235294117647,No dominant component
+Monsoon,Zianagar,Pirojpur,High,False,71.50735294117648,51.83823529411765,62.68382352941176,No dominant component
+Post-monsoon,Aditmari,Lalmonirhat,High,False,29.59558823529412,95.22058823529412,59.375,Exposure-led
+Post-monsoon,Alfadanga,Faridpur,High,False,99.81617647058823,34.00735294117647,39.338235294117645,Hazard-led
+Post-monsoon,Amtali,Barguna,Very High,False,91.72794117647058,97.79411764705883,38.23529411764706,Compound
+Post-monsoon,Bajitpur,Kishoreganj,High,False,61.76470588235294,47.97794117647059,89.52205882352942,Vulnerability-led
+Post-monsoon,Bakshiganj,Jamalpur,Very High,False,61.029411764705884,94.48529411764706,94.11764705882352,Compound
+Post-monsoon,Bamna,Barguna,High,False,99.44852941176471,83.82352941176471,25.36764705882353,Compound
+Post-monsoon,Banchharampur,Brahamanbaria,High,False,52.57352941176471,65.07352941176471,73.71323529411765,No dominant component
+Post-monsoon,Barguna Sadar,Barguna,Very High,False,98.89705882352942,94.11764705882352,37.86764705882353,Compound
+Post-monsoon,Batiaghata,Khulna,High,False,68.01470588235294,95.03676470588235,22.977941176470587,Exposure-led
+Post-monsoon,Bauphal,Patuakhali,High,False,81.43382352941177,79.96323529411765,51.83823529411765,Compound
+Post-monsoon,Betagi,Barguna,Very High,False,97.97794117647058,86.94852941176471,48.89705882352941,Compound
+Post-monsoon,Bhairab,Kishoreganj,High,False,90.99264705882352,41.911764705882355,72.42647058823529,Hazard-led
+Post-monsoon,Bhandaria,Pirojpur,High,False,95.40441176470588,70.77205882352942,44.11764705882353,Hazard-led
+Post-monsoon,Bhangura,Pabna,High,False,73.71323529411765,69.85294117647058,48.529411764705884,No dominant component
+Post-monsoon,Bhedarganj,Shariatpur,High,False,47.05882352941176,93.93382352941177,67.46323529411765,Exposure-led
+Post-monsoon,Bijoynagar,Brahamanbaria,High,False,46.875,76.28676470588235,58.82352941176471,Exposure-led
+Post-monsoon,Char Rajibpur,Kurigram,High,False,45.77205882352941,30.14705882352941,98.52941176470588,Vulnerability-led
+Post-monsoon,Chatmohar,Pabna,High,False,77.02205882352942,62.13235294117647,45.955882352941174,Hazard-led
+Post-monsoon,Chhatak,Sunamganj,High,False,39.338235294117645,88.05147058823529,75.36764705882352,Compound
+Post-monsoon,Companiganj,Sylhet,High,False,47.24264705882353,77.57352941176471,80.33088235294117,Compound
+Post-monsoon,Dacope,Khulna,High,False,87.13235294117648,32.720588235294116,89.70588235294117,Compound
+Post-monsoon,Dashmina,Patuakhali,Very High,True,76.10294117647058,89.52205882352942,79.96323529411765,Compound
+Post-monsoon,Daulatpur,Khulna,High,False,93.93382352941177,31.801470588235293,57.904411764705884,Hazard-led
+Post-monsoon,Derai,Sunamganj,High,False,63.41911764705882,67.64705882352942,73.16176470588235,No dominant component
+Post-monsoon,Dewanganj,Jamalpur,Very High,False,81.98529411764706,78.49264705882352,96.50735294117648,Compound
+Post-monsoon,Dhobaura,Mymensingh,Very High,False,40.44117647058824,90.44117647058823,90.80882352941177,Compound
+Post-monsoon,Dhunat,Bogra,High,False,74.08088235294117,66.54411764705883,74.26470588235294,No dominant component
+Post-monsoon,Dighalia,Khulna,High,False,89.70588235294117,81.80147058823529,26.47058823529412,Compound
+Post-monsoon,Dowarabazar,Sunamganj,High,False,36.213235294117645,79.04411764705883,87.5,Compound
+Post-monsoon,Dumki,Patuakhali,High,False,88.97058823529412,84.55882352941177,40.25735294117647,Compound
+Post-monsoon,Durgapur,Netrakona,High,False,35.11029411764706,76.47058823529412,79.04411764705883,Compound
+Post-monsoon,Gabtali,Bogra,High,False,70.03676470588235,73.52941176470588,52.57352941176471,No dominant component
+Post-monsoon,Gaibandha Sadar,Gaibandha,High,False,80.88235294117648,51.470588235294116,79.22794117647058,Compound
+Post-monsoon,Galachipa,Patuakhali,High,False,65.07352941176471,87.86764705882352,56.80147058823529,Exposure-led
+Post-monsoon,Gangni,Meherpur,High,False,60.29411764705882,53.49264705882353,76.47058823529412,Vulnerability-led
+Post-monsoon,Gobindaganj,Gaibandha,High,False,59.55882352941176,81.61764705882352,70.77205882352942,Exposure-led
+Post-monsoon,Gosairhat,Shariatpur,Very High,False,68.38235294117648,88.97058823529412,75.91911764705883,Compound
+Post-monsoon,Gowainghat,Sylhet,Very High,False,41.544117647058826,80.33088235294117,95.40441176470588,Compound
+Post-monsoon,Gurudaspur,Natore,High,False,70.58823529411765,50.73529411764706,55.33088235294118,No dominant component
+Post-monsoon,Haim Char,Chandpur,High,False,71.13970588235294,52.94117647058824,79.77941176470588,Vulnerability-led
+Post-monsoon,Haluaghat,Mymensingh,High,False,31.61764705882353,91.91176470588235,83.45588235294117,Compound
+Post-monsoon,Harinakunda,Jhenaidah,High,False,79.96323529411765,55.33088235294118,64.70588235294117,Hazard-led
+Post-monsoon,Hatiya,Noakhali,High,False,52.38970588235294,61.76470588235294,90.99264705882352,Vulnerability-led
+Post-monsoon,Hizla,Barisal,Very High,True,84.00735294117648,87.31617647058823,82.16911764705883,Compound
+Post-monsoon,Homna,Comilla,High,False,42.64705882352941,63.23529411764706,77.75735294117648,Vulnerability-led
+Post-monsoon,Hossainpur,Kishoreganj,High,False,40.99264705882353,83.08823529411765,88.78676470588235,Compound
+Post-monsoon,Islampur,Jamalpur,Very High,False,82.53676470588235,48.89705882352941,93.56617647058823,Compound
+Post-monsoon,Jagannathpur,Sunamganj,High,False,44.669117647058826,74.26470588235294,74.81617647058823,No dominant component
+Post-monsoon,Jaintiapur,Sylhet,High,False,36.029411764705884,77.75735294117648,82.35294117647058,Compound
+Post-monsoon,Jaldhaka,Nilphamari,High,False,18.198529411764707,98.71323529411765,74.44852941176471,Exposure-led
+Post-monsoon,Jamalpur Sadar,Jamalpur,High,False,25.36764705882353,87.13235294117648,80.14705882352942,Compound
+Post-monsoon,Kabirhat,Noakhali,Very High,False,58.08823529411765,86.76470588235294,91.17647058823529,Compound
+Post-monsoon,Kala Para,Patuakhali,High,False,53.86029411764706,98.16176470588235,37.5,Exposure-led
+Post-monsoon,Kalia,Narail,High,False,97.05882352941177,83.27205882352942,27.205882352941174,Compound
+Post-monsoon,Kaliganj,Lalmonirhat,High,False,49.080882352941174,93.75,45.588235294117645,Exposure-led
+Post-monsoon,Kalmakanda,Netrakona,High,False,16.176470588235293,88.78676470588235,92.46323529411765,Compound
+Post-monsoon,Kamalnagar,Lakshmipur,Very High,True,73.16176470588235,70.40441176470588,91.91176470588235,Vulnerability-led
+Post-monsoon,Kamarkhanda,Sirajganj,High,False,52.20588235294118,70.22058823529412,54.96323529411765,No dominant component
+Post-monsoon,Kanaighat,Sylhet,Very High,False,32.35294117647059,80.51470588235294,98.16176470588235,Compound
+Post-monsoon,Kanthalia,Jhalokati,High,False,97.79411764705883,86.02941176470588,34.92647058823529,Compound
+Post-monsoon,Kashiani,Gopalganj,High,False,98.52941176470588,55.88235294117647,47.42647058823529,Hazard-led
+Post-monsoon,Katiadi,Kishoreganj,Very High,False,66.17647058823529,63.60294117647059,94.30147058823529,Vulnerability-led
+Post-monsoon,Koyra,Khulna,High,False,83.45588235294117,22.977941176470587,93.19852941176471,Compound
+Post-monsoon,Kuliar Char,Kishoreganj,Very High,False,95.95588235294117,44.48529411764706,92.27941176470588,Compound
+Post-monsoon,Lakshmipur Sadar,Lakshmipur,Very High,False,99.08088235294117,45.220588235294116,85.66176470588235,Compound
+Post-monsoon,Lohagara,Narail,High,False,100.0,72.97794117647058,13.970588235294118,Hazard-led
+Post-monsoon,Madarganj,Jamalpur,Very High,False,51.28676470588235,97.05882352941177,95.95588235294117,Compound
+Post-monsoon,Magura Sadar,Magura,High,False,86.76470588235294,34.375,63.05147058823529,Hazard-led
+Post-monsoon,Mathbaria,Pirojpur,Very High,False,97.61029411764706,65.44117647058823,84.375,Compound
+Post-monsoon,Mehendiganj,Barisal,High,False,76.47058823529412,58.27205882352941,56.98529411764706,Hazard-led
+Post-monsoon,Melandaha,Jamalpur,Very High,False,54.22794117647059,99.08088235294117,89.15441176470588,Compound
+Post-monsoon,Mirzaganj,Patuakhali,Very High,False,96.13970588235294,89.88970588235294,46.875,Compound
+Post-monsoon,Mohammadpur,Magura,Very High,False,92.83088235294117,69.30147058823529,77.38970588235294,Compound
+Post-monsoon,Mollahat,Bagerhat,High,False,80.69852941176471,76.65441176470588,36.580882352941174,Compound
+Post-monsoon,Morrelganj,Bagerhat,Very High,True,94.85294117647058,67.83088235294117,90.625,Compound
+Post-monsoon,Muksudpur,Gopalganj,High,False,85.29411764705883,60.47794117647059,52.94117647058824,Hazard-led
+Post-monsoon,Muladi,Barisal,High,False,78.30882352941177,59.55882352941176,66.91176470588235,Hazard-led
+Post-monsoon,Nabinagar,Brahamanbaria,High,False,47.42647058823529,69.66911764705883,64.15441176470588,No dominant component
+Post-monsoon,Nagarpur,Tangail,High,False,40.625,82.72058823529412,82.72058823529412,Compound
+Post-monsoon,Nalitabari,Sherpur,High,False,20.588235294117645,93.38235294117648,84.19117647058823,Compound
+Post-monsoon,Nangalkot,Comilla,High,False,83.27205882352942,39.338235294117645,85.47794117647058,Compound
+Post-monsoon,Nasirnagar,Brahamanbaria,High,False,43.38235294117647,89.33823529411765,67.64705882352942,Exposure-led
+Post-monsoon,Nikli,Kishoreganj,High,False,27.75735294117647,55.51470588235294,93.93382352941177,Vulnerability-led
+Post-monsoon,Noakhali Sadar (Sudharam),Noakhali,High,False,71.875,47.61029411764706,79.41176470588235,Vulnerability-led
+Post-monsoon,Pakundia,Kishoreganj,High,False,61.21323529411765,63.05147058823529,84.55882352941177,Vulnerability-led
+Post-monsoon,Palashbari,Gaibandha,Very High,False,86.39705882352942,66.91176470588235,71.50735294117648,Hazard-led
+Post-monsoon,Patharghata,Barguna,Very High,True,96.32352941176471,90.80882352941177,68.56617647058823,Compound
+Post-monsoon,Patuakhali Sadar,Patuakhali,Very High,False,98.16176470588235,96.13970588235294,28.860294117647058,Compound
+Post-monsoon,Phulbari,Kurigram,High,False,24.264705882352942,86.21323529411765,93.01470588235294,Compound
+Post-monsoon,Rajapur,Jhalokati,High,False,90.07352941176471,73.89705882352942,29.59558823529412,Hazard-led
+Post-monsoon,Rajoir,Madaripur,High,False,84.92647058823529,77.38970588235294,25.919117647058826,Compound
+Post-monsoon,Ramgati,Lakshmipur,Very High,True,60.845588235294116,57.16911764705882,97.24264705882352,Vulnerability-led
+Post-monsoon,Raumari,Kurigram,Very High,False,34.19117647058824,92.09558823529412,98.34558823529412,Compound
+Post-monsoon,Royganj,Sirajganj,Very High,False,68.56617647058823,94.30147058823529,66.17647058823529,Exposure-led
+Post-monsoon,Roypur,Lakshmipur,High,False,88.78676470588235,45.404411764705884,57.53676470588235,Hazard-led
+Post-monsoon,Roypura,Narsingdi,High,False,91.17647058823529,32.904411764705884,68.01470588235294,Hazard-led
+Post-monsoon,Sadullapur,Gaibandha,Very High,False,76.28676470588235,75.0,78.30882352941177,Compound
+Post-monsoon,Saghatta,Gaibandha,Very High,False,85.84558823529412,51.10294117647059,86.76470588235294,Compound
+Post-monsoon,Saltha,Faridpur,High,False,77.20588235294117,72.24264705882352,33.82352941176471,Hazard-led
+Post-monsoon,Sandwip,Chittagong,Very High,False,98.34558823529412,48.713235294117645,89.88970588235294,Compound
+Post-monsoon,Sarail,Brahamanbaria,High,False,53.67647058823529,90.625,63.78676470588235,Exposure-led
+Post-monsoon,Sarishabari,Jamalpur,High,False,29.411764705882355,82.53676470588235,76.28676470588235,Compound
+Post-monsoon,Shailkupa,Jhenaidah,High,False,69.30147058823529,91.72794117647058,47.05882352941176,Exposure-led
+Post-monsoon,Shalikha,Magura,Very High,False,94.30147058823529,92.64705882352942,69.30147058823529,Compound
+Post-monsoon,Sherpur Sadar,Sherpur,Very High,False,39.52205882352941,98.89705882352942,87.13235294117648,Compound
+Post-monsoon,Singair,Manikganj,High,False,70.77205882352942,85.47794117647058,68.19852941176471,Exposure-led
+Post-monsoon,Singra,Natore,High,False,59.00735294117647,69.48529411764706,53.67647058823529,No dominant component
+Post-monsoon,Sonatola,Bogra,Very High,False,69.11764705882352,82.16911764705883,81.06617647058823,Compound
+Post-monsoon,Sreebardi,Sherpur,High,False,30.698529411764707,95.95588235294117,76.83823529411765,Compound
+Post-monsoon,Sreepur,Magura,High,False,67.27941176470588,91.36029411764706,58.45588235294118,Exposure-led
+Post-monsoon,Subarnachar,Noakhali,Very High,True,57.53676470588235,67.09558823529412,95.03676470588235,Vulnerability-led
+Post-monsoon,Sujanagar,Pabna,High,False,46.13970588235294,62.86764705882353,68.93382352941177,No dominant component
+Post-monsoon,Sulla,Sunamganj,High,False,28.49264705882353,62.68382352941176,88.41911764705883,Vulnerability-led
+Post-monsoon,Sundarganj,Gaibandha,Very High,False,51.654411764705884,76.83823529411765,91.54411764705883,Compound
+Post-monsoon,Tarash,Sirajganj,High,False,72.42647058823529,81.06617647058823,61.029411764705884,Exposure-led
+Post-monsoon,Terokhada,Khulna,Very High,False,82.72058823529412,97.97794117647058,52.20588235294118,Compound
+Post-monsoon,Tungi Para,Gopalganj,High,False,90.625,80.88235294117648,37.68382352941176,Compound
+Post-monsoon,Ullah Para,Sirajganj,High,False,63.05147058823529,88.60294117647058,50.91911764705882,Exposure-led
+Post-monsoon,Zakiganj,Sylhet,High,False,25.0,79.77941176470588,88.23529411764706,Compound
+Post-monsoon,Zanjira,Shariatpur,High,False,80.51470588235294,59.74264705882353,49.63235294117647,Hazard-led
+Post-monsoon,Zianagar,Pirojpur,High,False,91.54411764705883,51.83823529411765,62.68382352941176,Hazard-led
